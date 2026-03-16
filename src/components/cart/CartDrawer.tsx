@@ -57,7 +57,7 @@ export default function CartDrawer() {
                         <h3 className="font-medium text-gray-900 text-sm truncate">
                           {item.product.name}
                         </h3>
-                        <p className="text-sm text-gray-500">${item.product.price}</p>
+                        <p className="text-sm text-gray-500">R{item.product.price}</p>
                         <div className="flex items-center gap-2 mt-2">
                           <button
                             onClick={() => updateQuantity(item.product.id, item.quantity - 1)}
@@ -90,9 +90,12 @@ export default function CartDrawer() {
               <div className="border-t p-4">
                 <div className="flex justify-between items-center mb-4">
                   <span className="font-semibold text-gray-900">Total</span>
-                  <span className="text-xl font-bold text-gray-900">${totalPrice.toFixed(2)}</span>
+                  <span className="text-xl font-bold text-gray-900">R{totalPrice.toFixed(2)}</span>
                 </div>
-                <button className="w-full bg-indigo-600 text-white py-3 rounded-lg font-semibold hover:bg-indigo-700 transition-colors">
+                <button
+                  onClick={() => { alert("Checkout complete! Thank you for your order."); }}
+                  className="w-full bg-indigo-600 text-white py-3 rounded-lg font-semibold hover:bg-indigo-700 transition-colors"
+                >
                   Checkout
                 </button>
               </div>

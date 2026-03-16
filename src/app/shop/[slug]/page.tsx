@@ -71,9 +71,9 @@ export default function ProductPage() {
           </div>
 
           <div className="flex items-center gap-3 mt-6">
-            <span className="text-3xl font-bold text-gray-900">${product.price}</span>
+            <span className="text-3xl font-bold text-gray-900">R{product.price}</span>
             {onSale && (
-              <span className="text-xl text-gray-400 line-through">${product.regular_price}</span>
+              <span className="text-xl text-gray-400 line-through">R{product.regular_price}</span>
             )}
           </div>
 

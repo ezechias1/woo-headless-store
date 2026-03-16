@@ -43,9 +43,9 @@ export default function ProductCard({ product }: { product: Product }) {
 
         <div className="flex items-center justify-between mt-3">
           <div className="flex items-center gap-2">
-            <span className="text-lg font-bold text-gray-900">${product.price}</span>
+            <span className="text-lg font-bold text-gray-900">R{product.price}</span>
             {onSale && (
-              <span className="text-sm text-gray-400 line-through">${product.regular_price}</span>
+              <span className="text-sm text-gray-400 line-through">R{product.regular_price}</span>
             )}
           </div>
           <button
