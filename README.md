@@ -2,6 +2,10 @@
 
 A modern headless e-commerce storefront powered by WooCommerce REST API. Built with Next.js, TypeScript, and Tailwind CSS.
 
+**[Live Demo](https://woo-headless-store.vercel.app)**
+
+![WooStore](screenshot.png)
+
 Currently runs with mock data — swap in your WooCommerce credentials to connect to a live store.
 
 ## Features
